@@ -1,7 +1,7 @@
 # Avtomatik yaratiladi (scripts/track.py). Qo'lda o'zgartirmang.
-STATS = {'updated': '2026-11-29T16:27+00:00',
+STATS = {'updated': '2026-11-29T17:43+00:00',
  'daily_at': '2026-11-29T16:27+00:00',
- 'tot_check': {'tot_games': 23, 'tot_pin': 23, 'tot_mine': 23},
+ 'tot_check': {'tot_games': 0, 'tot_pin': 0, 'tot_mine': 0},
  'bookies': ['1xBet', 'Marathon Bet'],
  'signals': ['[🇪🇸 La Liga]\n'
              '⚽ Espanyol — Getafe · 01.12 01:00\n'
@@ -27,7 +27,7 @@ STATS = {'updated': '2026-11-29T16:27+00:00',
  'fav': {'n': 379, 'hit': 233, 'p': 237.37290000000004, 'profit': -6.929999999999999, 'bets': 220},
  'value': {'n': 29, 'hit': 8, 'profit': -9.500000000000002},
  'kelly': {'bank': 94863, 'bets': 29, 'peak': 100000, 'low': 94863},
- 'clv': {'n': 12, 'avg': 0.067, 'pos': 10},
+ 'clv': {'n': 14, 'avg': 0.0618, 'pos': 12},
  'elo': {'n': 56, 'brier_elo': 0.5683, 'brier_mkt': 0.5493, 'hit_elo': 30, 'hit_mkt': 30},
  'verdicts': {'fav': {'n': 175, 'ok': 126, 'p': 126.25529999999998},
               'value': {'n': 23, 'ok': 5, 'profit': -10.3},
