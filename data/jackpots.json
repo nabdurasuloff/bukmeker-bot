@@ -303,5 +303,75 @@
 "odds": 289.05,
 "p": 0.00433,
 "ev": 0.2522
+},
+{
+"at": "2026-12-01T04:15+00:00",
+"legs": [
+{
+"id": "378d4432ce400c83859123281c1189de",
+"lg": "soccer_spain_la_liga",
+"m": "Villarreal — Real Sociedad",
+"time": "2026-12-05T17:30:00Z",
+"i": 2,
+"pick": "Real Sociedad",
+"odds": 4.36,
+"book": "1xBet",
+"p": 0.2395,
+"ev": 0.0442
+},
+{
+"id": "b8725d38e30dcd0b3f19e689a65387d9",
+"lg": "soccer_epl",
+"m": "Everton — Fulham",
+"time": "2026-12-06T14:00:00Z",
+"i": 2,
+"pick": "Fulham",
+"odds": 3.21,
+"book": "1xBet",
+"p": 0.3234,
+"ev": 0.0381
+},
+{
+"id": "e6ead961d2200d2a81bb31c2e3e4b09b",
+"lg": "soccer_epl",
+"m": "Newcastle United — Sunderland",
+"time": "2026-12-06T14:00:00Z",
+"i": 0,
+"pick": "Newcastle United",
+"odds": 1.99,
+"book": "1xBet",
+"p": 0.5211,
+"ev": 0.037
+},
+{
+"id": "7a3763ed676aa657abff78f841bb851c",
+"lg": "soccer_italy_serie_a",
+"m": "Bologna — AS Roma",
+"time": "2026-12-04T19:45:00Z",
+"i": 2,
+"pick": "AS Roma",
+"odds": 1.78,
+"book": "1xBet",
+"p": 0.5806,
+"ev": 0.0335
+},
+{
+"id": "dce7c3c907eb304c1884dc9f87ecda2f",
+"lg": "soccer_spain_la_liga",
+"m": "Sevilla — Málaga",
+"time": "2026-12-07T20:00:00Z",
+"i": 0,
+"pick": "Sevilla",
+"odds": 1.51,
+"book": "1xBet",
+"p": 0.6817,
+"ev": 0.0294
+}
+],
+"stake": 500,
+"k": 4,
+"odds": 74.86,
+"p": 0.01597,
+"ev": 0.1959
 }
 ]
