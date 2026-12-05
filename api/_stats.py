@@ -1,7 +1,7 @@
 # Avtomatik yaratiladi (scripts/track.py). Qo'lda o'zgartirmang.
-STATS = {'updated': '2026-12-05T16:30+00:00',
+STATS = {'updated': '2026-12-05T17:06+00:00',
  'daily_at': '2026-12-05T16:30+00:00',
- 'tot_check': {'tot_games': 19, 'tot_pin': 19, 'tot_mine': 19},
+ 'tot_check': {'tot_games': 0, 'tot_pin': 0, 'tot_mine': 0},
  'bookies': ['1xBet', 'Marathon Bet'],
  'signals': ['[🇪🇸 La Liga]\n'
              '⚽ Athletic Bilbao — Real Madrid · 06.12 20:15\n'
@@ -27,7 +27,7 @@ STATS = {'updated': '2026-12-05T16:30+00:00',
  'fav': {'n': 502, 'hit': 311, 'p': 312.7278000000002, 'profit': -10.920000000000003, 'bets': 299},
  'value': {'n': 44, 'hit': 15, 'profit': -7.0900000000000025},
  'kelly': {'bank': 92092, 'bets': 44, 'peak': 100000, 'low': 90878},
- 'clv': {'n': 14, 'avg': 0.0618, 'pos': 12},
+ 'clv': {'n': 15, 'avg': 0.0613, 'pos': 13},
  'elo': {'n': 93, 'brier_elo': 0.5673, 'brier_mkt': 0.552, 'hit_elo': 50, 'hit_mkt': 50},
  'verdicts': {'fav': {'n': 227, 'ok': 162, 'p': 163.23489999999995},
               'value': {'n': 36, 'ok': 11, 'profit': -7.320000000000001},
