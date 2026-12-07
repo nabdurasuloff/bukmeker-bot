@@ -411,5 +411,75 @@
 "odds": 12.75,
 "p": 0.08356,
 "ev": 0.0651
+},
+{
+"at": "2026-12-07T20:58+00:00",
+"legs": [
+{
+"id": "fa2083aa036ed501e5e8290041f38046",
+"lg": "soccer_spain_la_liga",
+"m": "Deportivo La Coruña — Athletic Bilbao",
+"time": "2026-12-13T15:15:00Z",
+"i": 2,
+"pick": "Athletic Bilbao",
+"odds": 2.37,
+"book": "1xBet",
+"p": 0.4361,
+"ev": 0.0336
+},
+{
+"id": "e13b3fcbc90c658c72551d15ac24dbff",
+"lg": "soccer_italy_serie_a",
+"m": "Lazio — AS Roma",
+"time": "2026-12-13T11:30:00Z",
+"i": 2,
+"pick": "AS Roma",
+"odds": 2.23,
+"book": "1xBet",
+"p": 0.4635,
+"ev": 0.0336
+},
+{
+"id": "39dfae8b536841370e74bd5579c9808b",
+"lg": "soccer_italy_serie_a",
+"m": "Napoli — AC Milan",
+"time": "2026-12-13T19:45:00Z",
+"i": 0,
+"pick": "Napoli",
+"odds": 2.45,
+"book": "1xBet",
+"p": 0.419,
+"ev": 0.0266
+},
+{
+"id": "b0e098cb07f4916a905fbc0863b15492",
+"lg": "soccer_spain_la_liga",
+"m": "Real Madrid — CA Osasuna",
+"time": "2026-12-13T20:00:00Z",
+"i": 0,
+"pick": "Real Madrid",
+"odds": 1.19,
+"book": "1xBet",
+"p": 0.8604,
+"ev": 0.0239
+},
+{
+"id": "6f104e29ae14ebba34d3b1059afbb51b",
+"lg": "soccer_epl",
+"m": "Manchester City — Chelsea",
+"time": "2026-12-12T17:30:00Z",
+"i": 2,
+"pick": "Chelsea",
+"odds": 5.9,
+"book": "1xBet",
+"p": 0.1734,
+"ev": 0.0231
+}
+],
+"stake": 500,
+"k": 4,
+"odds": 90.91,
+"p": 0.01264,
+"ev": 0.1487
 }
 ]
