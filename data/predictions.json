@@ -93,7 +93,8 @@
 ],
 "home": "Philadelphia 76ers",
 "lg": "basketball_nba",
-"result": null,
+"result": 1,
+"score": "93:110",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -139,7 +140,8 @@
 ],
 "home": "Buffalo Sabres",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 1,
+"score": "1:3",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -861,7 +863,8 @@
 ],
 "home": "Golden State Warriors",
 "lg": "basketball_nba",
-"result": null,
+"result": 0,
+"score": "142:117",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -915,7 +918,8 @@
 ],
 "home": "Orlando Magic",
 "lg": "basketball_nba",
-"result": null,
+"result": 1,
+"score": "101:106",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -1312,36 +1316,36 @@
 "away": "Los Angeles Kings",
 "best": [
 [
-2.17,
+2.19,
 "Pinnacle"
 ],
 [
-1.77,
+1.76,
 "Pinnacle"
 ]
 ],
 "blend": [
-0.4473,
-0.5527
+0.4436,
+0.5564
 ],
 "books": {
 "Pinnacle": [
-2.17,
-1.77
+2.19,
+1.76
 ]
 },
 "coupon": null,
 "coupon_t": null,
 "draw": false,
 "fair": [
-0.4473,
-0.5527
+0.4436,
+0.5564
 ],
 "home": "San Jose Sharks",
 "lg": "icehockey_nhl",
 "result": null,
 "sig": null,
-"snap": "2026-12-11T00:33+00:00",
+"snap": "2026-12-12T00:46+00:00",
 "src": "Pinnacle",
 "time": "2026-12-12T03:10:00Z",
 "verdict": {
@@ -2063,6 +2067,60 @@
 "snap": "2026-11-10T15:44+00:00",
 "src": "Pinnacle",
 "time": "2026-11-11T00:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"107805571c077145074f4d64f1f3fc7d": {
+"away": "New York Knicks",
+"best": [
+[
+1.75,
+"1xBet"
+],
+[
+2.21,
+"Pinnacle"
+]
+],
+"blend": [
+0.5637,
+0.4363
+],
+"books": {
+"1xBet": [
+1.75,
+2.15
+],
+"Marathon Bet": [
+1.72,
+2.11
+],
+"Pinnacle": [
+1.73,
+2.21
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.5637,
+0.4363
+],
+"home": "Miami Heat",
+"lg": "basketball_nba",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T01:40:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -3492,7 +3550,8 @@
 ],
 "home": "Udinese",
 "lg": "soccer_italy_serie_a",
-"result": null,
+"result": 2,
+"score": "2:3",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -3538,11 +3597,58 @@
 ],
 "home": "Columbus Blue Jackets",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 0,
+"score": "7:4",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
 "time": "2026-12-11T00:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"1b921c60ae6a78a7f450f633028c2b4d": {
+"away": "Anaheim Ducks",
+"best": [
+[
+1.81,
+"Pinnacle"
+],
+[
+2.11,
+"Pinnacle"
+]
+],
+"blend": [
+0.5398,
+0.4602
+],
+"books": {
+"Pinnacle": [
+1.81,
+2.11
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.5398,
+0.4602
+],
+"home": "Buffalo Sabres",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T00:10:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -3769,7 +3875,8 @@
 ],
 "home": "New Jersey Devils",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 0,
+"score": "7:1",
 "sig": null,
 "snap": "2026-12-09T00:20+00:00",
 "src": "Pinnacle",
@@ -3990,6 +4097,74 @@
 "p": 0.7405,
 "total": null,
 "type": "fav"
+}
+},
+"1f5686124b17d6802d5f8ed5cbbfa1b1": {
+"away": "Alavés",
+"best": [
+[
+2.81,
+"Pinnacle"
+],
+[
+3.5,
+"1xBet"
+],
+[
+2.68,
+"1xBet"
+]
+],
+"blend": [
+0.3456,
+0.2815,
+0.3729
+],
+"books": {
+"1xBet": [
+2.81,
+3.5,
+2.68
+],
+"Marathon Bet": [
+2.73,
+3.4,
+2.61
+],
+"Pinnacle": [
+2.81,
+3.43,
+2.61
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.3979,
+0.289,
+0.3131
+],
+"fair": [
+0.3456,
+0.2815,
+0.3729
+],
+"home": "Levante",
+"lg": "soccer_spain_la_liga",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T13:00:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
 }
 },
 "1fae7f34ec6035dffa74feb148ee26c7": {
@@ -4868,6 +5043,52 @@
 "type": "skip"
 }
 },
+"2487a8e959551ef4e5f6ebdffddcf493": {
+"away": "Washington Capitals",
+"best": [
+[
+1.68,
+"Pinnacle"
+],
+[
+2.33,
+"Pinnacle"
+]
+],
+"blend": [
+0.584,
+0.416
+],
+"books": {
+"Pinnacle": [
+1.68,
+2.33
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.584,
+0.416
+],
+"home": "Colorado Avalanche",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T02:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
 "24951cb0c4ce9bbd312763a6c8752afe": {
 "away": "Colorado Avalanche",
 "best": [
@@ -5036,6 +5257,52 @@
 "snap": "2026-12-06T16:32+00:00",
 "src": "Pinnacle",
 "time": "2026-12-06T22:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"25ac7d975297fc5f07966b2e275c18df": {
+"away": "Montréal Canadiens",
+"best": [
+[
+2.09,
+"Pinnacle"
+],
+[
+1.83,
+"Pinnacle"
+]
+],
+"blend": [
+0.4656,
+0.5344
+],
+"books": {
+"Pinnacle": [
+2.09,
+1.83
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.4656,
+0.5344
+],
+"home": "Columbus Blue Jackets",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T18:10:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -5294,7 +5561,8 @@
 ],
 "home": "Utah Mammoth",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 0,
+"score": "3:1",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -5778,6 +6046,128 @@
 "p": null,
 "total": null,
 "type": "skip",
+"ver": 2
+}
+},
+"2b8890e5bd604e0c0a81a306d2e26db5": {
+"away": "Bologna",
+"best": [
+[
+1.63,
+"Pinnacle"
+],
+[
+4.21,
+"1xBet"
+],
+[
+6.14,
+"1xBet"
+]
+],
+"blend": [
+0.6024,
+0.2373,
+0.1603
+],
+"books": {
+"1xBet": [
+1.62,
+4.21,
+6.14
+],
+"Marathon Bet": [
+1.6,
+4.15,
+6.05
+],
+"Pinnacle": [
+1.63,
+4.0,
+5.84
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.5622,
+0.2478,
+0.19
+],
+"fair": [
+0.6024,
+0.2373,
+0.1603
+],
+"home": "Como",
+"lg": "soccer_italy_serie_a",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T19:45:00Z",
+"verdict": {
+"ev": null,
+"i": 0,
+"odds": 1.62,
+"p": 0.6024,
+"total": null,
+"type": "fav",
+"ver": 2
+}
+},
+"2bc28d93b1ed10f1fe59e33cbcff8120": {
+"away": "Milwaukee Bucks",
+"best": [
+[
+1.29,
+"1xBet"
+],
+[
+4.02,
+"Pinnacle"
+]
+],
+"blend": [
+0.7743,
+0.2257
+],
+"books": {
+"1xBet": [
+1.29,
+3.81
+],
+"Marathon Bet": [
+1.27,
+3.74
+],
+"Pinnacle": [
+1.27,
+4.02
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.7743,
+0.2257
+],
+"home": "Memphis Grizzlies",
+"lg": "basketball_nba",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T22:10:00Z",
+"verdict": {
+"ev": null,
+"i": 0,
+"odds": 1.29,
+"p": 0.7743,
+"total": null,
+"type": "fav",
 "ver": 2
 }
 },
@@ -6871,7 +7261,8 @@
 ],
 "home": "Los Angeles Clippers",
 "lg": "basketball_nba",
-"result": null,
+"result": 1,
+"score": "113:127",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -6988,6 +7379,60 @@
 "ver": 2
 }
 },
+"35922eac8c75252400466bad9209f15b": {
+"away": "Denver Nuggets",
+"best": [
+[
+2.98,
+"1xBet"
+],
+[
+1.45,
+"Pinnacle"
+]
+],
+"blend": [
+0.3242,
+0.6758
+],
+"books": {
+"1xBet": [
+2.98,
+1.43
+],
+"Marathon Bet": [
+2.93,
+1.4
+],
+"Pinnacle": [
+2.91,
+1.45
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.3242,
+0.6758
+],
+"home": "Utah Jazz",
+"lg": "basketball_nba",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T02:40:00Z",
+"verdict": {
+"ev": null,
+"i": 1,
+"odds": 1.43,
+"p": 0.6758,
+"total": null,
+"type": "fav",
+"ver": 2
+}
+},
 "35ca45d3e548dc7207fd7f1696ab16f5": {
 "away": "Memphis Grizzlies",
 "best": [
@@ -7074,7 +7519,8 @@
 ],
 "home": "Seattle Kraken",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 1,
+"score": "3:6",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -9242,7 +9688,8 @@
 ],
 "home": "Vancouver Canucks",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 1,
+"score": "1:5",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -9351,7 +9798,8 @@
 ],
 "home": "Los Angeles Lakers",
 "lg": "basketball_nba",
-"result": null,
+"result": 1,
+"score": "119:120",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -9419,7 +9867,8 @@
 ],
 "home": "Elche CF",
 "lg": "soccer_spain_la_liga",
-"result": null,
+"result": 1,
+"score": "0:0",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -10442,6 +10891,93 @@
 "ver": 2
 }
 },
+"52a005e23716872fc40b6471bdfcc80f": {
+"away": "Real Racing Club de Santander",
+"best": [
+[
+1.5,
+"Pinnacle"
+],
+[
+5.29,
+"1xBet"
+],
+[
+6.26,
+"1xBet"
+]
+],
+"blend": [
+0.6558,
+0.1806,
+0.1635
+],
+"books": {
+"1xBet": [
+1.5,
+5.29,
+6.26
+],
+"Marathon Bet": [
+1.46,
+5.15,
+6.1
+],
+"Pinnacle": [
+1.5,
+5.18,
+5.7
+]
+},
+"coupon": {
+"at": "2026-12-12T00:46+00:00",
+"book": "1xBet",
+"i": 2,
+"odds": 6.26,
+"p": 0.1635,
+"stake": 100,
+"ver": 2
+},
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.69,
+0.1908,
+0.1192
+],
+"fair": [
+0.6558,
+0.1806,
+0.1635
+],
+"home": "Real Betis",
+"lg": "soccer_spain_la_liga",
+"result": null,
+"sig": {
+"at": "2026-12-12T00:46+00:00",
+"book": "1xBet",
+"ev": 0.0237,
+"fair": 0.1635,
+"i": 2,
+"odds": 6.26
+},
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T20:00:00Z",
+"verdict": {
+"book": "1xBet",
+"ev": 0.0237,
+"i": 2,
+"odds": 6.26,
+"p": 0.1635,
+"total": {
+"p": 0.6892,
+"side": "over"
+},
+"type": "value",
+"ver": 2
+}
+},
 "52ae2e941683c481406b9de58cd3baa3": {
 "away": "Detroit Red Wings",
 "best": [
@@ -10937,6 +11473,74 @@
 "snap": "2026-11-17T17:01+00:00",
 "src": "Pinnacle",
 "time": "2026-11-18T00:40:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"56d607f7a2c1f59158ac8ebddcad0d49": {
+"away": "Sassuolo",
+"best": [
+[
+2.71,
+"Pinnacle"
+],
+[
+3.65,
+"1xBet"
+],
+[
+2.75,
+"1xBet"
+]
+],
+"blend": [
+0.3584,
+0.2763,
+0.3653
+],
+"books": {
+"1xBet": [
+2.65,
+3.65,
+2.75
+],
+"Marathon Bet": [
+2.57,
+3.54,
+2.67
+],
+"Pinnacle": [
+2.71,
+3.49,
+2.66
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.3996,
+0.2888,
+0.3116
+],
+"fair": [
+0.3584,
+0.2763,
+0.3653
+],
+"home": "Lecce",
+"lg": "soccer_italy_serie_a",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T17:00:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -12973,6 +13577,60 @@
 "ver": 2
 }
 },
+"60f59ebe9a78cc2431a8f7222a5c2c4b": {
+"away": "Charlotte Hornets",
+"best": [
+[
+1.92,
+"1xBet"
+],
+[
+1.98,
+"Pinnacle"
+]
+],
+"blend": [
+0.5094,
+0.4906
+],
+"books": {
+"1xBet": [
+1.92,
+1.95
+],
+"Marathon Bet": [
+1.88,
+1.91
+],
+"Pinnacle": [
+1.91,
+1.98
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.5094,
+0.4906
+],
+"home": "Washington Wizards",
+"lg": "basketball_nba",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T00:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
 "60fd73164f7b0d1848f998d922155d87": {
 "away": "Phoenix Suns",
 "best": [
@@ -13470,6 +14128,120 @@
 "p": 0.6095,
 "total": null,
 "type": "fav",
+"ver": 2
+}
+},
+"651812cd9f87fb995b4d36ecb9475ec6": {
+"away": "Nashville Predators",
+"best": [
+[
+2.32,
+"Pinnacle"
+],
+[
+1.68,
+"Pinnacle"
+]
+],
+"blend": [
+0.4169,
+0.5831
+],
+"books": {
+"Pinnacle": [
+2.32,
+1.68
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.4169,
+0.5831
+],
+"home": "Seattle Kraken",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T03:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"6531f078db2bf0b53d3ea3c067f0ea9d": {
+"away": "Leeds United",
+"best": [
+[
+2.0,
+"Pinnacle"
+],
+[
+3.78,
+"1xBet"
+],
+[
+4.01,
+"1xBet"
+]
+],
+"blend": [
+0.4827,
+0.2715,
+0.2459
+],
+"books": {
+"1xBet": [
+1.99,
+3.78,
+4.01
+],
+"Marathon Bet": [
+1.96,
+3.72,
+3.95
+],
+"Pinnacle": [
+2.0,
+3.75,
+3.78
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.4723,
+0.2943,
+0.2335
+],
+"fair": [
+0.4896,
+0.2562,
+0.2541
+],
+"home": "Liverpool",
+"lg": "soccer_epl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T15:00:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
 "ver": 2
 }
 },
@@ -14804,7 +15576,8 @@
 ],
 "home": "Winnipeg Jets",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 0,
+"score": "5:2",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -15003,6 +15776,93 @@
 "p": 0.7093,
 "total": {
 "p": 0.6534,
+"side": "over"
+},
+"type": "value",
+"ver": 2
+}
+},
+"6f104e29ae14ebba34d3b1059afbb51b": {
+"away": "Chelsea",
+"best": [
+[
+1.65,
+"Pinnacle"
+],
+[
+4.62,
+"1xBet"
+],
+[
+5.28,
+"1xBet"
+]
+],
+"blend": [
+0.5983,
+0.2238,
+0.1779
+],
+"books": {
+"1xBet": [
+1.64,
+4.62,
+5.28
+],
+"Marathon Bet": [
+1.62,
+4.55,
+5.2
+],
+"Pinnacle": [
+1.65,
+4.52,
+4.85
+]
+},
+"coupon": {
+"at": "2026-12-12T00:46+00:00",
+"book": "1xBet",
+"i": 2,
+"odds": 5.28,
+"p": 0.1949,
+"stake": 200,
+"ver": 2
+},
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.6027,
+0.245,
+0.1523
+],
+"fair": [
+0.5954,
+0.2097,
+0.1949
+],
+"home": "Manchester City",
+"lg": "soccer_epl",
+"result": null,
+"sig": {
+"at": "2026-12-12T00:46+00:00",
+"book": "1xBet",
+"ev": 0.0293,
+"fair": 0.1949,
+"i": 2,
+"odds": 5.28
+},
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T17:30:00Z",
+"verdict": {
+"book": "1xBet",
+"ev": 0.0293,
+"i": 2,
+"odds": 5.28,
+"p": 0.1949,
+"total": {
+"p": 0.6029,
 "side": "over"
 },
 "type": "value",
@@ -15254,6 +16114,74 @@
 "snap": "2026-11-25T18:08+00:00",
 "src": "Pinnacle",
 "time": "2026-11-26T00:00:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"719efb642d4e7a8c77f8eb9bd37e0039": {
+"away": "Newcastle United",
+"best": [
+[
+3.78,
+"Pinnacle"
+],
+[
+3.71,
+"1xBet"
+],
+[
+2.1,
+"1xBet"
+]
+],
+"blend": [
+0.264,
+0.2843,
+0.4517
+],
+"books": {
+"1xBet": [
+3.71,
+3.71,
+2.1
+],
+"Marathon Bet": [
+3.62,
+3.62,
+2.04
+],
+"Pinnacle": [
+3.78,
+3.58,
+2.05
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.2789,
+0.3077,
+0.4134
+],
+"fair": [
+0.2541,
+0.2687,
+0.4773
+],
+"home": "Ipswich Town",
+"lg": "soccer_epl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T15:00:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -15935,7 +16863,8 @@
 ],
 "home": "Ottawa Senators",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 0,
+"score": "5:2",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -17604,6 +18533,74 @@
 "type": "skip"
 }
 },
+"801891db3ea7475f18fd0a6454759397": {
+"away": "Brentford",
+"best": [
+[
+3.29,
+"1xBet"
+],
+[
+3.57,
+"1xBet"
+],
+[
+2.32,
+"1xBet"
+]
+],
+"blend": [
+0.3178,
+0.2895,
+0.3927
+],
+"books": {
+"1xBet": [
+3.29,
+3.57,
+2.32
+],
+"Marathon Bet": [
+3.2,
+3.48,
+2.26
+],
+"Pinnacle": [
+3.24,
+3.53,
+2.28
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.3468,
+0.314,
+0.3392
+],
+"fair": [
+0.2984,
+0.2732,
+0.4284
+],
+"home": "Fulham",
+"lg": "soccer_epl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T15:00:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
 "806787e1b3ac73d09e3ae05f6d595865": {
 "away": "Los Angeles Kings",
 "best": [
@@ -18351,6 +19348,52 @@
 "type": "skip"
 }
 },
+"841609ac3b663bebe3c992a14ad278a8": {
+"away": "Pittsburgh Penguins",
+"best": [
+[
+1.68,
+"Pinnacle"
+],
+[
+2.31,
+"Pinnacle"
+]
+],
+"blend": [
+0.5822,
+0.4178
+],
+"books": {
+"Pinnacle": [
+1.68,
+2.31
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.5822,
+0.4178
+],
+"home": "Tampa Bay Lightning",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T20:40:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
 "842fcc5b9feb8c63054a661ad1fc8926": {
 "away": "Hull City",
 "best": [
@@ -18536,6 +19579,56 @@
 "type": "skip"
 }
 },
+"85fb474afed9c2bc86f25ee774cce375": {
+"away": "Golden State Warriors",
+"best": [
+[
+1.74,
+"1xBet"
+],
+[
+2.17,
+"1xBet"
+]
+],
+"blend": [
+0.5586,
+0.4414
+],
+"books": {
+"1xBet": [
+1.74,
+2.17
+],
+"Marathon Bet": [
+1.71,
+2.13
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.5586,
+0.4414
+],
+"home": "Cleveland Cavaliers",
+"lg": "basketball_nba",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "2 ta bukmeker o'rtachasi",
+"time": "2026-12-13T01:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
 "86684f64a8ec8385537a36c3b3768935": {
 "away": "Oklahoma City Thunder",
 "best": [
@@ -18686,6 +19779,52 @@
 "i": 0,
 "odds": 1.23,
 "p": 0.8059,
+"total": null,
+"type": "fav",
+"ver": 2
+}
+},
+"87338bd47177a7e0825e609914a42ca2": {
+"away": "St Louis Blues",
+"best": [
+[
+1.57,
+"Pinnacle"
+],
+[
+2.56,
+"Pinnacle"
+]
+],
+"blend": [
+0.6248,
+0.3752
+],
+"books": {
+"Pinnacle": [
+1.57,
+2.56
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.6248,
+0.3752
+],
+"home": "Dallas Stars",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T01:10:00Z",
+"verdict": {
+"ev": null,
+"i": 0,
+"odds": null,
+"p": 0.6248,
 "total": null,
 "type": "fav",
 "ver": 2
@@ -18978,7 +20117,8 @@
 ],
 "home": "Phoenix Suns",
 "lg": "basketball_nba",
-"result": null,
+"result": 1,
+"score": "104:123",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -19229,6 +20369,56 @@
 "snap": "2026-11-12T16:09+00:00",
 "src": "Pinnacle",
 "time": "2026-11-13T00:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"8a13fda6e93d0296138ec932e27ce4c7": {
+"away": "Minnesota Timberwolves",
+"best": [
+[
+2.29,
+"1xBet"
+],
+[
+1.67,
+"1xBet"
+]
+],
+"blend": [
+0.4163,
+0.5837
+],
+"books": {
+"1xBet": [
+2.29,
+1.67
+],
+"Marathon Bet": [
+2.25,
+1.64
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.4163,
+0.5837
+],
+"home": "Phoenix Suns",
+"lg": "basketball_nba",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "2 ta bukmeker o'rtachasi",
+"time": "2026-12-13T02:10:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -19749,7 +20939,8 @@
 ],
 "home": "Miami Heat",
 "lg": "basketball_nba",
-"result": null,
+"result": 0,
+"score": "139:89",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -20045,7 +21236,8 @@
 ],
 "home": "Milwaukee Bucks",
 "lg": "basketball_nba",
-"result": null,
+"result": 1,
+"score": "119:130",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -20571,7 +21763,8 @@
 ],
 "home": "Dallas Mavericks",
 "lg": "basketball_nba",
-"result": null,
+"result": 0,
+"score": "129:95",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -21114,7 +22307,8 @@
 ],
 "home": "Washington Wizards",
 "lg": "basketball_nba",
-"result": null,
+"result": 0,
+"score": "106:105",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -21706,6 +22900,52 @@
 "ver": 2
 }
 },
+"9b364c91baaa73e1c8f6e30294dcaf0e": {
+"away": "Edmonton Oilers",
+"best": [
+[
+1.75,
+"Pinnacle"
+],
+[
+2.2,
+"Pinnacle"
+]
+],
+"blend": [
+0.5592,
+0.4408
+],
+"books": {
+"Pinnacle": [
+1.75,
+2.2
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.5592,
+0.4408
+],
+"home": "Ottawa Senators",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T00:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
 "9cfc9baa9752f981c0113b26b79b944b": {
 "away": "New York Knicks",
 "best": [
@@ -21745,7 +22985,8 @@
 ],
 "home": "Charlotte Hornets",
 "lg": "basketball_nba",
-"result": null,
+"result": 1,
+"score": "103:114",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -21791,7 +23032,8 @@
 ],
 "home": "Los Angeles Kings",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 0,
+"score": "6:3",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -22420,6 +23662,77 @@
 "ver": 2
 }
 },
+"a0779dbc294bff027431b9ab20c1ef45": {
+"away": "Barcelona",
+"best": [
+[
+20.0,
+"1xBet"
+],
+[
+11.69,
+"Pinnacle"
+],
+[
+1.14,
+"1xBet"
+]
+],
+"blend": [
+0.0468,
+0.0691,
+0.8841
+],
+"books": {
+"1xBet": [
+20.0,
+10.7,
+1.14
+],
+"Marathon Bet": [
+19.75,
+10.25,
+1.13
+],
+"Pinnacle": [
+16.75,
+11.69,
+1.12
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.0543,
+0.1058,
+0.8399
+],
+"fair": [
+0.0468,
+0.0691,
+0.8841
+],
+"home": "Málaga",
+"lg": "soccer_spain_la_liga",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T17:30:00Z",
+"verdict": {
+"ev": null,
+"i": 2,
+"odds": 1.14,
+"p": 0.8841,
+"total": {
+"p": 0.8514,
+"side": "over"
+},
+"type": "fav",
+"ver": 2
+}
+},
 "a0f9e8fe2bf16915a30b5f5033b2a519": {
 "away": "Orlando Magic",
 "best": [
@@ -22518,6 +23831,52 @@
 "p": null,
 "total": null,
 "type": "skip",
+"ver": 2
+}
+},
+"a3066dd507a75c9412afe7c8c369591b": {
+"away": "Winnipeg Jets",
+"best": [
+[
+1.51,
+"Pinnacle"
+],
+[
+2.75,
+"Pinnacle"
+]
+],
+"blend": [
+0.6511,
+0.3489
+],
+"books": {
+"Pinnacle": [
+1.51,
+2.75
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.6511,
+0.3489
+],
+"home": "Minnesota Wild",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T20:40:00Z",
+"verdict": {
+"ev": null,
+"i": 0,
+"odds": null,
+"p": 0.6511,
+"total": null,
+"type": "fav",
 "ver": 2
 }
 },
@@ -23441,7 +24800,8 @@
 ],
 "home": "Sacramento Kings",
 "lg": "basketball_nba",
-"result": null,
+"result": 0,
+"score": "109:106",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -24760,6 +26120,52 @@
 "ver": 2
 }
 },
+"b4047c12d26cd05e2b535cbad982602a": {
+"away": "Vegas Golden Knights",
+"best": [
+[
+2.34,
+"Pinnacle"
+],
+[
+1.67,
+"Pinnacle"
+]
+],
+"blend": [
+0.4132,
+0.5868
+],
+"books": {
+"Pinnacle": [
+2.34,
+1.67
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.4132,
+0.5868
+],
+"home": "Toronto Maple Leafs",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T00:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
 "b41e3393a8af7e5ec563d7c3022020ad": {
 "away": "Buffalo Sabres",
 "best": [
@@ -25032,7 +26438,8 @@
 ],
 "home": "Florida Panthers",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 0,
+"score": "2:0",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -25229,7 +26636,8 @@
 ],
 "home": "Brooklyn Nets",
 "lg": "basketball_nba",
-"result": null,
+"result": 0,
+"score": "121:116",
 "sig": null,
 "snap": "2026-12-11T00:33+00:00",
 "src": "Pinnacle",
@@ -25933,6 +27341,90 @@
 "p": null,
 "total": null,
 "type": "skip",
+"ver": 2
+}
+},
+"b98705db1a69c7166527803c3fb333fb": {
+"away": "Rayo Vallecano",
+"best": [
+[
+1.71,
+"1xBet"
+],
+[
+4.42,
+"1xBet"
+],
+[
+5.22,
+"Pinnacle"
+]
+],
+"blend": [
+0.606,
+0.2142,
+0.1798
+],
+"books": {
+"1xBet": [
+1.71,
+4.42,
+4.93
+],
+"Marathon Bet": [
+1.66,
+4.3,
+4.8
+],
+"Pinnacle": [
+1.62,
+4.41,
+5.22
+]
+},
+"coupon": {
+"at": "2026-12-12T00:46+00:00",
+"book": "1xBet",
+"i": 0,
+"odds": 1.71,
+"p": 0.606,
+"stake": 1300,
+"ver": 2
+},
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.6374,
+0.2163,
+0.1463
+],
+"fair": [
+0.606,
+0.2142,
+0.1798
+],
+"home": "Villarreal",
+"lg": "soccer_spain_la_liga",
+"result": null,
+"sig": {
+"at": "2026-12-12T00:46+00:00",
+"book": "1xBet",
+"ev": 0.0362,
+"fair": 0.606,
+"i": 0,
+"odds": 1.71
+},
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T15:15:00Z",
+"verdict": {
+"book": "1xBet",
+"ev": 0.0362,
+"i": 0,
+"odds": 1.71,
+"p": 0.606,
+"total": null,
+"type": "value",
 "ver": 2
 }
 },
@@ -27349,6 +28841,52 @@
 "ver": 2
 }
 },
+"c6256585fbe453140d5f7901e7df4030": {
+"away": "Utah Mammoth",
+"best": [
+[
+2.8,
+"Pinnacle"
+],
+[
+1.5,
+"Pinnacle"
+]
+],
+"blend": [
+0.3435,
+0.6565
+],
+"books": {
+"Pinnacle": [
+2.8,
+1.5
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.3435,
+0.6565
+],
+"home": "Chicago Blackhawks",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T00:10:00Z",
+"verdict": {
+"ev": null,
+"i": 1,
+"odds": null,
+"p": 0.6565,
+"total": null,
+"type": "fav",
+"ver": 2
+}
+},
 "c672f144ecbb937d3b15b483847129d2": {
 "away": "Anaheim Ducks",
 "best": [
@@ -28361,6 +29899,52 @@
 "ver": 2
 }
 },
+"cd4d6c252dcada028532b63ea337796f": {
+"away": "New Jersey Devils",
+"best": [
+[
+2.31,
+"Pinnacle"
+],
+[
+1.68,
+"Pinnacle"
+]
+],
+"blend": [
+0.4178,
+0.5822
+],
+"books": {
+"Pinnacle": [
+2.31,
+1.68
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.4178,
+0.5822
+],
+"home": "Boston Bruins",
+"lg": "icehockey_nhl",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T18:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
 "cd691e8b28d5b604d02299341205b52c": {
 "away": "Arsenal",
 "best": [
@@ -28480,6 +30064,60 @@
 "snap": "2026-11-14T14:25+00:00",
 "src": "Pinnacle",
 "time": "2026-11-15T03:10:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"ce52f05acc97569d227181b0b9bc145d": {
+"away": "Orlando Magic",
+"best": [
+[
+1.68,
+"Pinnacle"
+],
+[
+2.31,
+"1xBet"
+]
+],
+"blend": [
+0.5822,
+0.4178
+],
+"books": {
+"1xBet": [
+1.66,
+2.31
+],
+"Marathon Bet": [
+1.63,
+2.27
+],
+"Pinnacle": [
+1.68,
+2.31
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.5822,
+0.4178
+],
+"home": "Philadelphia 76ers",
+"lg": "basketball_nba",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T00:40:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -29919,44 +31557,44 @@
 "away": "San Antonio Spurs",
 "best": [
 [
-2.18,
+2.29,
 "Pinnacle"
 ],
 [
-1.76,
+1.7,
 "Pinnacle"
 ]
 ],
 "blend": [
-0.4446,
-0.5554
+0.4233,
+0.5767
 ],
 "books": {
 "1xBet": [
-2.17,
-1.74
+2.25,
+1.69
 ],
 "Marathon Bet": [
-2.13,
-1.71
+2.21,
+1.66
 ],
 "Pinnacle": [
-2.18,
-1.76
+2.29,
+1.7
 ]
 },
 "coupon": null,
 "coupon_t": null,
 "draw": false,
 "fair": [
-0.4446,
-0.5554
+0.4233,
+0.5767
 ],
 "home": "Boston Celtics",
 "lg": "basketball_nba",
 "result": null,
 "sig": null,
-"snap": "2026-12-11T00:33+00:00",
+"snap": "2026-12-12T00:46+00:00",
 "src": "Pinnacle",
 "time": "2026-12-12T01:10:00Z",
 "verdict": {
@@ -30854,6 +32492,74 @@
 "snap": "2026-11-28T16:21+00:00",
 "src": "Pinnacle",
 "time": "2026-11-29T14:05:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"e13b3fcbc90c658c72551d15ac24dbff": {
+"away": "AS Roma",
+"best": [
+[
+3.68,
+"1xBet"
+],
+[
+3.68,
+"Pinnacle"
+],
+[
+2.12,
+"1xBet"
+]
+],
+"blend": [
+0.2641,
+0.2611,
+0.4748
+],
+"books": {
+"1xBet": [
+3.68,
+3.68,
+2.12
+],
+"Marathon Bet": [
+3.58,
+3.58,
+2.06
+],
+"Pinnacle": [
+3.64,
+3.68,
+2.06
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.2789,
+0.2833,
+0.4378
+],
+"fair": [
+0.2641,
+0.2611,
+0.4748
+],
+"home": "Lazio",
+"lg": "soccer_italy_serie_a",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T11:30:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -32016,6 +33722,77 @@
 "type": "fav"
 }
 },
+"e7d99229906cb5415e41b96f3e1319bc": {
+"away": "Venezia",
+"best": [
+[
+2.96,
+"Pinnacle"
+],
+[
+3.29,
+"1xBet"
+],
+[
+2.67,
+"1xBet"
+]
+],
+"blend": [
+0.3278,
+0.3006,
+0.3716
+],
+"books": {
+"1xBet": [
+2.96,
+3.29,
+2.67
+],
+"Marathon Bet": [
+2.88,
+3.2,
+2.59
+],
+"Pinnacle": [
+2.96,
+3.22,
+2.62
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": true,
+"elo": [
+0.4238,
+0.2857,
+0.2905
+],
+"fair": [
+0.3278,
+0.3006,
+0.3716
+],
+"home": "Cagliari",
+"lg": "soccer_italy_serie_a",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-12T14:00:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": {
+"p": 0.6523,
+"side": "under"
+},
+"type": "skip",
+"ver": 2
+}
+},
 "e7f30a1c549ae1d91aac850b81bad637": {
 "away": "San Jose Sharks",
 "best": [
@@ -32406,6 +34183,60 @@
 "snap": "2026-12-08T03:11+00:00",
 "src": "Pinnacle",
 "time": "2026-12-09T00:00:00Z",
+"verdict": {
+"ev": null,
+"i": null,
+"odds": null,
+"p": null,
+"total": null,
+"type": "skip",
+"ver": 2
+}
+},
+"eb651a48ccd86464f3eb0a41dd67d465": {
+"away": "Atlanta Hawks",
+"best": [
+[
+1.75,
+"Pinnacle"
+],
+[
+2.2,
+"1xBet"
+]
+],
+"blend": [
+0.5582,
+0.4418
+],
+"books": {
+"1xBet": [
+1.72,
+2.2
+],
+"Marathon Bet": [
+1.69,
+2.16
+],
+"Pinnacle": [
+1.75,
+2.19
+]
+},
+"coupon": null,
+"coupon_t": null,
+"draw": false,
+"fair": [
+0.5582,
+0.4418
+],
+"home": "Portland Trail Blazers",
+"lg": "basketball_nba",
+"result": null,
+"sig": null,
+"snap": "2026-12-12T00:46+00:00",
+"src": "Pinnacle",
+"time": "2026-12-13T03:10:00Z",
 "verdict": {
 "ev": null,
 "i": null,
@@ -32818,7 +34649,8 @@
 ],
 "home": "Tampa Bay Lightning",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 1,
+"score": "1:5",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -34182,7 +36014,8 @@
 ],
 "home": "New York Islanders",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 1,
+"score": "2:3",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
@@ -34750,7 +36583,8 @@
 ],
 "home": "Montréal Canadiens",
 "lg": "icehockey_nhl",
-"result": null,
+"result": 1,
+"score": "3:4",
 "sig": null,
 "snap": "2026-12-10T00:53+00:00",
 "src": "Pinnacle",
