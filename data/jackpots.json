@@ -414,7 +414,10 @@
 "k": null,
 "odds": 12.75,
 "p": 0.08356,
-"ev": 0.0651
+"ev": 0.0651,
+"express_ret": 0,
+"hits": 0,
+"done": true
 },
 {
 "at": "2026-12-07T20:58+00:00",
@@ -484,6 +487,80 @@
 "k": 4,
 "odds": 90.91,
 "p": 0.01264,
-"ev": 0.1487
+"ev": 0.1487,
+"express_ret": 0,
+"system_ret": 0,
+"hits": 1,
+"done": true
+},
+{
+"at": "2026-12-14T01:54+00:00",
+"legs": [
+{
+"id": "e659a79df5633ddadf312a6330fbc67b",
+"lg": "soccer_epl",
+"m": "Brighton and Hove Albion — Ipswich Town",
+"time": "2026-12-20T14:00:00Z",
+"i": 0,
+"pick": "Brighton and Hove Albion",
+"odds": 1.4,
+"book": "1xBet",
+"p": 0.7453,
+"ev": 0.0434
+},
+{
+"id": "4e063d889e9d5d8bc623315204500961",
+"lg": "soccer_spain_la_liga",
+"m": "Sevilla — Real Racing Club de Santander",
+"time": "2026-12-19T13:00:00Z",
+"i": 2,
+"pick": "Real Racing Club de Santander",
+"odds": 6.21,
+"book": "1xBet",
+"p": 0.1658,
+"ev": 0.0296
+},
+{
+"id": "f39ad3b2d7ee539f8c661ce41b931a29",
+"lg": "soccer_spain_la_liga",
+"m": "Deportivo La Coruña — Real Madrid",
+"time": "2026-12-20T20:00:00Z",
+"i": 2,
+"pick": "Real Madrid",
+"odds": 1.34,
+"book": "1xBet",
+"p": 0.7674,
+"ev": 0.0283
+},
+{
+"id": "66284619d2539becc21eabc92bcfdc67",
+"lg": "soccer_epl",
+"m": "Leeds United — Fulham",
+"time": "2026-12-19T15:00:00Z",
+"i": 0,
+"pick": "Leeds United",
+"odds": 1.93,
+"book": "1xBet",
+"p": 0.5327,
+"ev": 0.0281
+},
+{
+"id": "62a071dd8ec7c330800083b0cec9f74c",
+"lg": "soccer_epl",
+"m": "Arsenal — Manchester United",
+"time": "2026-12-20T16:30:00Z",
+"i": 0,
+"pick": "Arsenal",
+"odds": 1.43,
+"book": "1xBet",
+"p": 0.7181,
+"ev": 0.0269
+}
+],
+"stake": 500,
+"k": 4,
+"odds": 32.15,
+"p": 0.03627,
+"ev": 0.1663
 }
 ]
