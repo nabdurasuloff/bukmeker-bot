@@ -1,7 +1,7 @@
 # Avtomatik yaratiladi (scripts/track.py). Qo'lda o'zgartirmang.
-STATS = {'updated': '2026-12-18T14:17+00:00',
+STATS = {'updated': '2026-12-18T22:42+00:00',
  'daily_at': '2026-12-18T14:17+00:00',
- 'tot_check': {'tot_games': 20, 'tot_pin': 20, 'tot_mine': 20},
+ 'tot_check': {'tot_games': 0, 'tot_pin': 0, 'tot_mine': 0},
  'bookies': ['1xBet', 'Marathon Bet'],
  'signals': ['[🇪🇸 La Liga]\n'
              '⚽ Sevilla — Real Racing Club de Santander · 19.12 18:00\n'
@@ -32,7 +32,7 @@ STATS = {'updated': '2026-12-18T14:17+00:00',
  'fav': {'n': 709, 'hit': 424, 'p': 437.4453000000006, 'profit': -34.31, 'bets': 422},
  'value': {'n': 54, 'hit': 19, 'profit': -6.780000000000002},
  'kelly': {'bank': 94877, 'bets': 54, 'peak': 100000, 'low': 89450},
- 'clv': {'n': 15, 'avg': 0.0613, 'pos': 13},
+ 'clv': {'n': 16, 'avg': 0.0603, 'pos': 14},
  'elo': {'n': 153, 'brier_elo': 0.6144, 'brier_mkt': 0.6026, 'hit_elo': 72, 'hit_mkt': 74},
  'verdicts': {'fav': {'n': 313, 'ok': 221, 'p': 222.85880000000006},
               'value': {'n': 44, 'ok': 15, 'profit': -5.01},
@@ -53,12 +53,7 @@ STATS = {'updated': '2026-12-18T14:17+00:00',
                      "so'm"]},
  'coupon_v2': {'n': 37, 'won': 16, 'staked': 42200, 'profit': -1975},
  'coupon_tot': {'n': 2, 'won': 2, 'staked': 1400, 'profit': 1456},
- 'coupon_open': [{'label': 'Frosinone — Lazio · 18.12 22:30\n'
-                           "   Lazio g'alabasi @2.32 (1xBet) → 800 so'm",
-                  'stake': 800,
-                  'win': 1056,
-                  'time': '2026-12-18T17:30:00Z'},
-                 {'label': 'Milwaukee Bucks — Phoenix Suns · 19.12 06:10\n'
+ 'coupon_open': [{'label': 'Milwaukee Bucks — Phoenix Suns · 19.12 06:10\n'
                            "   Milwaukee Bucks g'alabasi @3.23 (1xBet) → 400 so'm",
                   'stake': 400,
                   'win': 892,
