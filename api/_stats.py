@@ -1,7 +1,7 @@
 # Avtomatik yaratiladi (scripts/track.py). Qo'lda o'zgartirmang.
-STATS = {'updated': '2026-12-19T13:30+00:00',
+STATS = {'updated': '2026-12-19T18:18+00:00',
  'daily_at': '2026-12-19T13:30+00:00',
- 'tot_check': {'tot_games': 19, 'tot_pin': 19, 'tot_mine': 19},
+ 'tot_check': {'tot_games': 0, 'tot_pin': 0, 'tot_mine': 0},
  'bookies': ['1xBet', 'Marathon Bet'],
  'signals': ['[🏴 Angliya Premer-ligasi]\n'
              '⚽ Manchester City — Hull City · 19.12 20:00\n'
@@ -80,7 +80,7 @@ STATS = {'updated': '2026-12-19T13:30+00:00',
  'fav': {'n': 709, 'hit': 424, 'p': 437.4453000000006, 'profit': -34.31, 'bets': 422},
  'value': {'n': 54, 'hit': 19, 'profit': -6.780000000000002},
  'kelly': {'bank': 94877, 'bets': 54, 'peak': 100000, 'low': 89450},
- 'clv': {'n': 16, 'avg': 0.0603, 'pos': 14},
+ 'clv': {'n': 17, 'avg': 0.0583, 'pos': 15},
  'elo': {'n': 153, 'brier_elo': 0.6144, 'brier_mkt': 0.6026, 'hit_elo': 72, 'hit_mkt': 74},
  'verdicts': {'fav': {'n': 313, 'ok': 221, 'p': 222.85880000000006},
               'value': {'n': 44, 'ok': 15, 'profit': -5.01},
@@ -101,12 +101,7 @@ STATS = {'updated': '2026-12-19T13:30+00:00',
                      "so'm"]},
  'coupon_v2': {'n': 37, 'won': 16, 'staked': 42200, 'profit': -1975},
  'coupon_tot': {'n': 2, 'won': 2, 'staked': 1400, 'profit': 1456},
- 'coupon_open': [{'label': 'CA Osasuna — Villarreal · 19.12 22:30\n'
-                           "   Villarreal g'alabasi @2.37 (1xBet) → 700 so'm",
-                  'stake': 700,
-                  'win': 959,
-                  'time': '2026-12-19T17:30:00Z'},
-                 {'label': 'Barcelona — Real Sociedad · 20.12 01:00\n'
+ 'coupon_open': [{'label': 'Barcelona — Real Sociedad · 20.12 01:00\n'
                            "   Barcelona g'alabasi @1.19 (1xBet) → 4 400 so'm",
                   'stake': 4400,
                   'win': 836,
