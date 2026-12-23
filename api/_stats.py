@@ -1,7 +1,7 @@
 # Avtomatik yaratiladi (scripts/track.py). Qo'lda o'zgartirmang.
-STATS = {'updated': '2026-12-23T15:06+00:00',
+STATS = {'updated': '2026-12-23T22:50+00:00',
  'daily_at': '2026-12-23T15:06+00:00',
- 'tot_check': {'tot_games': 13, 'tot_pin': 13, 'tot_mine': 13},
+ 'tot_check': {'tot_games': 0, 'tot_pin': 0, 'tot_mine': 0},
  'bookies': ['1xBet', 'Marathon Bet'],
  'signals': ['[🏀 NBA]\n'
              '🏟 Brooklyn Nets — San Antonio Spurs · 24.12 05:40\n'
@@ -15,7 +15,7 @@ STATS = {'updated': '2026-12-23T15:06+00:00',
  'fav': {'n': 805, 'hit': 487, 'p': 495.9798000000004, 'profit': -29.849999999999998, 'bets': 488},
  'value': {'n': 69, 'hit': 26, 'profit': -6.920000000000003},
  'kelly': {'bank': 96816, 'bets': 69, 'peak': 100000, 'low': 89450},
- 'clv': {'n': 21, 'avg': 0.0502, 'pos': 19},
+ 'clv': {'n': 22, 'avg': 0.0515, 'pos': 20},
  'elo': {'n': 183, 'brier_elo': 0.5949, 'brier_mkt': 0.5829, 'hit_elo': 92, 'hit_mkt': 93},
  'verdicts': {'fav': {'n': 360, 'ok': 252, 'p': 255.79350000000008},
               'value': {'n': 50, 'ok': 17, 'profit': -8.580000000000002},
