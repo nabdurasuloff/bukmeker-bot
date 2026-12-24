@@ -636,5 +636,75 @@
 "odds": 235.53,
 "p": 0.00495,
 "ev": 0.1647
+},
+{
+"at": "2026-12-24T15:01+00:00",
+"legs": [
+{
+"id": "85a2379bc49135f2759709e55af0c4c6",
+"lg": "basketball_nba",
+"m": "Golden State Warriors — Denver Nuggets",
+"time": "2026-12-26T03:30:00Z",
+"i": 0,
+"pick": "Golden State Warriors",
+"odds": 2.61,
+"book": "1xBet",
+"p": 0.4039,
+"ev": 0.0542
+},
+{
+"id": "59173e89b34c91bdb63264dfe7bc8d44",
+"lg": "soccer_epl",
+"m": "Coventry City — Brentford",
+"time": "2026-12-30T19:30:00Z",
+"i": 0,
+"pick": "Coventry City",
+"odds": 4.26,
+"book": "1xBet",
+"p": 0.2434,
+"ev": 0.0369
+},
+{
+"id": "66cb0f1b125af7ca4659af3183762b24",
+"lg": "soccer_epl",
+"m": "Crystal Palace — Arsenal",
+"time": "2026-12-27T19:00:00Z",
+"i": 2,
+"pick": "Arsenal",
+"odds": 1.48,
+"book": "1xBet",
+"p": 0.6931,
+"ev": 0.0258
+},
+{
+"id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+"lg": "soccer_epl",
+"m": "Aston Villa — Leeds United",
+"time": "2026-12-26T12:30:00Z",
+"i": 0,
+"pick": "Aston Villa",
+"odds": 2.31,
+"book": "1xBet",
+"p": 0.4421,
+"ev": 0.0213
+},
+{
+"id": "7b8e9fbe2e01f6d226912da50200056b",
+"lg": "soccer_epl",
+"m": "Tottenham Hotspur — Brighton and Hove Albion",
+"time": "2026-12-29T19:30:00Z",
+"i": 0,
+"pick": "Tottenham Hotspur",
+"odds": 2.73,
+"book": "1xBet",
+"p": 0.3738,
+"ev": 0.0205
+}
+],
+"stake": 500,
+"k": 4,
+"odds": 103.77,
+"p": 0.01126,
+"ev": 0.1685
 }
 ]
