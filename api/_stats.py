@@ -1,7 +1,7 @@
 # Avtomatik yaratiladi (scripts/track.py). Qo'lda o'zgartirmang.
-STATS = {'updated': '2026-12-26T14:24+00:00',
+STATS = {'updated': '2026-12-26T18:00+00:00',
  'daily_at': '2026-12-26T14:24+00:00',
- 'tot_check': {'tot_games': 20, 'tot_pin': 20, 'tot_mine': 20},
+ 'tot_check': {'tot_games': 0, 'tot_pin': 0, 'tot_mine': 0},
  'bookies': ['1xBet', 'Marathon Bet'],
  'signals': ['[🏴 Angliya Premer-ligasi]\n'
              '⚽ Ipswich Town — Brentford · 26.12 20:00\n'
@@ -34,7 +34,7 @@ STATS = {'updated': '2026-12-26T14:24+00:00',
  'fav': {'n': 839, 'hit': 503, 'p': 517.3632000000003, 'profit': -35.47999999999998, 'bets': 511},
  'value': {'n': 70, 'hit': 26, 'profit': -7.920000000000003},
  'kelly': {'bank': 96641, 'bets': 70, 'peak': 100000, 'low': 89450},
- 'clv': {'n': 22, 'avg': 0.0515, 'pos': 20},
+ 'clv': {'n': 23, 'avg': 0.0473, 'pos': 20},
  'elo': {'n': 183, 'brier_elo': 0.5949, 'brier_mkt': 0.5829, 'hit_elo': 92, 'hit_mkt': 93},
  'verdicts': {'fav': {'n': 381, 'ok': 262, 'p': 269.93040000000025},
               'value': {'n': 51, 'ok': 17, 'profit': -9.580000000000002},
@@ -55,17 +55,7 @@ STATS = {'updated': '2026-12-26T14:24+00:00',
                      "❌ Alavés — Elche CF 2:0 · durang @3.94 → -300 so'm"]},
  'coupon_v2': {'n': 54, 'won': 24, 'staked': 56500, 'profit': 578},
  'coupon_tot': {'n': 3, 'won': 3, 'staked': 2100, 'profit': 2086},
- 'coupon_open': [{'label': 'Everton — Sunderland · 26.12 20:00\n'
-                           "   Everton g'alabasi @1.91 (1xBet) → 1 000 so'm",
-                  'stake': 1000,
-                  'win': 910,
-                  'time': '2026-12-26T15:00:00Z'},
-                 {'label': 'Ipswich Town — Brentford · 26.12 20:00\n'
-                           "   Brentford g'alabasi @1.78 (1xBet) → 700 so'm",
-                  'stake': 700,
-                  'win': 546,
-                  'time': '2026-12-26T15:00:00Z'},
-                 {'label': 'Newcastle United — Manchester City · 27.12 01:00\n'
+ 'coupon_open': [{'label': 'Newcastle United — Manchester City · 27.12 01:00\n'
                            "   Newcastle United g'alabasi @3.78 (1xBet) → 200 so'm",
                   'stake': 200,
                   'win': 556,
