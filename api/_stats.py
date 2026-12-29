@@ -1,7 +1,7 @@
 # Avtomatik yaratiladi (scripts/track.py). Qo'lda o'zgartirmang.
-STATS = {'updated': '2026-12-29T15:55+00:00',
+STATS = {'updated': '2026-12-29T18:45+00:00',
  'daily_at': '2026-12-29T15:55+00:00',
- 'tot_check': {'tot_games': 30, 'tot_pin': 29, 'tot_mine': 30},
+ 'tot_check': {'tot_games': 0, 'tot_pin': 0, 'tot_mine': 0},
  'bookies': ['1xBet', 'Marathon Bet'],
  'signals': ['[🏴 Angliya Premer-ligasi]\n'
              '⚽ Crystal Palace — Bournemouth · 31.12 00:30\n'
@@ -33,7 +33,7 @@ STATS = {'updated': '2026-12-29T15:55+00:00',
  'fav': {'n': 887, 'hit': 532, 'p': 547.2004999999999, 'profit': -30.959999999999997, 'bets': 541},
  'value': {'n': 74, 'hit': 26, 'profit': -11.920000000000002},
  'kelly': {'bank': 93901, 'bets': 74, 'peak': 100000, 'low': 89450},
- 'clv': {'n': 23, 'avg': 0.0473, 'pos': 20},
+ 'clv': {'n': 24, 'avg': 0.047, 'pos': 21},
  'elo': {'n': 193, 'brier_elo': 0.598, 'brier_mkt': 0.5867, 'hit_elo': 97, 'hit_mkt': 99},
  'verdicts': {'fav': {'n': 404, 'ok': 275, 'p': 285.8091000000004},
               'value': {'n': 55, 'ok': 17, 'profit': -13.580000000000002},
@@ -60,15 +60,15 @@ STATS = {'updated': '2026-12-29T15:55+00:00',
                   'stake': 900,
                   'win': 621,
                   'time': '2026-12-29T20:15:00Z'},
-                 {'label': 'Crystal Palace — Bournemouth · 31.12 00:30\n'
-                           "   Bournemouth g'alabasi @2.10 (1xBet) → 700 so'm",
-                  'stake': 700,
-                  'win': 770,
-                  'time': '2026-12-30T19:30:00Z'},
                  {'label': 'Coventry City — Brentford · 31.12 00:30\n'
                            "   Coventry City g'alabasi @4.62 (1xBet) → 300 so'm",
                   'stake': 300,
                   'win': 1086,
+                  'time': '2026-12-30T19:30:00Z'},
+                 {'label': 'Crystal Palace — Bournemouth · 31.12 00:30\n'
+                           "   Bournemouth g'alabasi @2.10 (1xBet) → 700 so'm",
+                  'stake': 700,
+                  'win': 770,
                   'time': '2026-12-30T19:30:00Z'},
                  {'label': 'Manchester United — Sunderland · 31.12 00:30\n'
                            "   Sunderland g'alabasi @5.89 (1xBet) → 100 so'm",
