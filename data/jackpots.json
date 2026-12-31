@@ -780,5 +780,75 @@
 "odds": 108.28,
 "p": 0.01074,
 "ev": 0.1628
+},
+{
+"at": "2026-12-31T15:39+00:00",
+"legs": [
+{
+"id": "b55726d50de69aed81b7f557d280e5fe",
+"lg": "soccer_italy_serie_a",
+"m": "Bologna — Juventus",
+"time": "2027-01-03T19:45:00Z",
+"i": 2,
+"pick": "Juventus",
+"odds": 2.09,
+"book": "1xBet",
+"p": 0.4946,
+"ev": 0.0337
+},
+{
+"id": "b5903f892ee330960d3215c42390d6af",
+"lg": "soccer_spain_la_liga",
+"m": "Real Racing Club de Santander — Athletic Bilbao",
+"time": "2027-01-03T17:30:00Z",
+"i": 2,
+"pick": "Athletic Bilbao",
+"odds": 1.81,
+"book": "1xBet",
+"p": 0.5701,
+"ev": 0.0319
+},
+{
+"id": "65fb374c9824e5fc73c075002d5bf2d9",
+"lg": "soccer_epl",
+"m": "Brentford — Crystal Palace",
+"time": "2027-01-02T15:00:00Z",
+"i": 0,
+"pick": "Brentford",
+"odds": 1.7,
+"book": "1xBet",
+"p": 0.6057,
+"ev": 0.0297
+},
+{
+"id": "08cff1d61a4e243b19aa2953d8cae7d2",
+"lg": "soccer_italy_serie_a",
+"m": "Frosinone — Bologna",
+"time": "2027-01-06T14:00:00Z",
+"i": 0,
+"pick": "Frosinone",
+"odds": 2.5,
+"book": "1xBet",
+"p": 0.4115,
+"ev": 0.0288
+},
+{
+"id": "50a4b42d2076075a7c8685b5faa5409d",
+"lg": "soccer_italy_serie_a",
+"m": "Venezia — AS Roma",
+"time": "2027-01-05T17:30:00Z",
+"i": 2,
+"pick": "AS Roma",
+"odds": 1.57,
+"book": "1xBet",
+"p": 0.6547,
+"ev": 0.0279
+}
+],
+"stake": 500,
+"k": 4,
+"odds": 25.24,
+"p": 0.04601,
+"ev": 0.1614
 }
 ]
